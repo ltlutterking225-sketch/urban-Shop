@@ -1,0 +1,13 @@
+
+*.log
+*.tmp
+
+Thumbs.db
+Desktop.ini
+
+.vscode/
+
+node_modules/
+
+.env
+.env.local
