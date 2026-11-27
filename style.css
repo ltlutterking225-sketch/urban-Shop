@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 12px 0;
+    color: #ccc;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+#accueil {
+    background: linear-gradient(120deg, #111, #444);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#accueil h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+#accueil p {
+    margin-bottom: 30px;
+}
+
+#accueil a {
+    display: inline-block;
+    background: orange;
+    color: black;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#accueil a:hover {
+    background: white;
+}
+
+#produits {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#produits h2,
+#panier h2,
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.sous-titre {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.produits-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+article {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ddd;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-7px);
+}
+
+article img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+article h3 {
+    margin: 15px 0;
+}
+
+article p {
+    color: #e67e00;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.acheter {
+    background: orange;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.acheter:hover {
+    background: #111;
+    color: white;
+}
+
+#panier {
+    background: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#panier p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+#prix-total {
+    color: #e67e00;
+    font-weight: bold;
+}
+
+#contact {
+    background: #ddd;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+#contact p {
+    margin: 12px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #accueil h2 {
+        font-size: 28px;
+    }
+
+    article {
+        width: 100%;
+        max-width: 350px;
+    }
+}

@@ -1,11 +1,81 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
-    <title>Mon premier projet</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Shop</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Bonjour, je découvre Git !</h1>
-    <p>Je travaille sur ma branche test.</p>
-    <p>Bienvenue dans ma boutique Urban Shop !</p>
+
+    <header>
+        <h1>URBAN SHOP</h1>
+        <p>Bienvenue dans notre boutique en ligne</p>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#produits">Produits</a>
+            <a href="#contact">Contact</a>
+            <a href="#panier">Panier (<span id="compteur">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>La mode à votre portée</h2>
+            <p>Découvrez notre collection de vêtements et accessoires.</p>
+            <a href="#produits">Découvrir nos produits</a>
+        </section>
+
+        
+<section id="produits">
+    <h2>Nos produits</h2>
+    <p class="sous-titre">Découvre notre collection</p>
+
+    <div class="produits-container">
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-shirt">
+            <h3>T-shirt Urban</h3>
+            <p>5 000 FCFA</p>
+            <button class="acheter">Acheter</button>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Jean">
+            <h3>Jean tendance</h3>
+            <p>10 000 FCFA</p>
+            <button class="acheter">Acheter</button>
+        </article>
+
+        <article>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Chaussures">
+            <h3>Chaussures Street</h3>
+            <p>15 000 FCFA</p>
+            <button class="acheter">Acheter</button>
+        </article>
+
+    </div>
+   </section>
+
+   <section id="panier">
+    <h2>Mon panier</h2>
+    <p>Nombre d'articles : <span id="total">0</span></p>
+    <p>Total : <span id="prix-total">0</span> FCFA</p>
+   </section>
+
+        <section id="contact">
+            <h2>Contactez-nous</h2>
+            <p>Contact: 0788243171</p>
+            <p>Email :lt.lutterking225@gmail.com</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Urban Shop - Tous droits réservés</p>
+    </footer>
+    <script src="script.js"></script>
 </body>
 </html>
